@@ -43,8 +43,6 @@ stat entry required from the user.
   the dataset. Stats are fetched and injected silently
 - ⚡ **Auto-calculated fields** — CRR, RRR, and Runs Needed are computed automatically
   from other inputs, reducing manual entry
-- 📊 **Comprehensive model comparison** — DL models (MLP, Wide & Deep, 1D-CNN) and
-  ML models (XGBoost, LightGBM, CatBoost) were trained and benchmarked for both tasks
 - 🌐 **Responsive UI** — works on desktop and mobile browsers
 
 ---
@@ -62,12 +60,12 @@ Flask Backend (app.py)
 ├── /predict_phase1
 │       ├── Label Encode categoricals
 │       ├── StandardScaler transform
-│       └── CatBoost Regressor ──► Predicted Final Score
+│       └── Regressor ──► Predicted Final Score
 │
 └── /predict_phase2
 ├── Label Encode categoricals
 ├── StandardScaler transform
-└── CatBoost Classifier ──► Win / Loss + Confidence %
+└── Classifier ──► Win / Loss + Confidence %
 
 ## 🛠️ Tech Stack
 
