@@ -21,10 +21,10 @@ Built with CatBoost, Python Flask, and a responsive HTML/CSS/JS frontend.
 
 This project is divided into two prediction phases:
 
-| Phase | Task | Type | Model Used |
-|-------|------|------|------------|
-| Phase 1 | Predict the **final score** of the first innings | Regression | CatBoost Regressor |
-| Phase 2 | Predict whether the **batting team wins** the second innings chase | Classification | CatBoost Classifier |
+| Phase | Task | Type |
+|-------|------|------|
+| Phase 1 | Predict the **final score** of the first innings | Regression |
+| Phase 2 | Predict whether the **batting team wins** the second innings chase | Classification |
 
 Both phases use ball-by-ball match data enriched with pitch conditions and
 live player statistics. Player names are entered via an autocomplete search field,
