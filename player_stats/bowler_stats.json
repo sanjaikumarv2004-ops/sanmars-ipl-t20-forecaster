@@ -1,0 +1,994 @@
+{
+    "A Kamboj": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "AJ Hosein": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "AU Rashid": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Abdul Samad": {
+        "bowler_econ": 12.33,
+        "bowler_avg": 56.5
+    },
+    "Abhishek Sharma": {
+        "bowler_econ": 8.12,
+        "bowler_avg": 31.14
+    },
+    "Adam Milne": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Adam Zampa": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Aiden Markram": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Akash Deep": {
+        "bowler_econ": 10.39,
+        "bowler_avg": 41.2
+    },
+    "Akash Madhwal": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Akash Singh": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Alzarri Joseph": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Aman Hakim Khan": {
+        "bowler_econ": 13.0,
+        "bowler_avg": 130000.0
+    },
+    "Amit Mishra": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Andre Russell": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Andrew Tye": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Ankit Rajpoot": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Anrich Nortje": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Anukul Roy": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Arjun Tendulkar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Arshad Khan": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Arshad Khan (2)": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Arshdeep Singh": {
+        "bowler_econ": 8.11,
+        "bowler_avg": 27.15
+    },
+    "Atharva Taide": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Avesh Khan": {
+        "bowler_econ": 8.23,
+        "bowler_avg": 25.32
+    },
+    "Axar Patel": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Ayush Badoni": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Azmatullah Omarzai": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Basil Thampi": {
+        "bowler_econ": 9.6,
+        "bowler_avg": 39.18
+    },
+    "Ben Stokes": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Bhuvneshwar Kumar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "C Green": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "CJ Green": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "CR Woakes": {
+        "bowler_econ": 8.73,
+        "bowler_avg": 22.47
+    },
+    "Chetan Sakariya": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Chris Gayle": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Chris Jordan": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Chris Morris": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "D Jansen": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "DS Rathi": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Dale Steyn": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Dan Christian": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Daniel Sams": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Darshan Nalkande": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Daryl Mitchell": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "David Warner": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "David Wiese": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "David Willey": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Deepak Chahar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Deepak Hooda": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Dewald Brevis": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Dhawal Kulkarni": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Dushmantha Chameera": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Dwaine Pretorius": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Dwayne Bravo": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Fabian Allen": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Fazalhaq Farooqi": {
+        "bowler_econ": 8.68,
+        "bowler_avg": 55.0
+    },
+    "G Coetzee": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "GD Phillips": {
+        "bowler_econ": 9.23,
+        "bowler_avg": 20.0
+    },
+    "GHS Garton": {
+        "bowler_econ": 8.41,
+        "bowler_avg": 45.33
+    },
+    "Glenn Maxwell": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Gulbadin Naib": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Gurnoor Brar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "H Sharma": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Harbhajan Singh": {
+        "bowler_econ": 7.04,
+        "bowler_avg": 27.34
+    },
+    "Hardik Pandya": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Harpreet Brar": {
+        "bowler_econ": 7.68,
+        "bowler_avg": 42.11
+    },
+    "Harshal Patel": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Harshit Rana": {
+        "bowler_econ": 10.06,
+        "bowler_avg": 51.99
+    },
+    "Hrithik Shokeen": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "IC Porel": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Imran Tahir": {
+        "bowler_econ": 7.74,
+        "bowler_avg": 21.09
+    },
+    "Ishant Sharma": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Isuru Udana": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "J Little": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "JA Richardson": {
+        "bowler_econ": 10.61,
+        "bowler_avg": 40.67
+    },
+    "JE Root": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "JL Pattinson": {
+        "bowler_econ": 8.68,
+        "bowler_avg": 29.18
+    },
+    "JP Behrendorff": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Jagadeesha Suchith": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Jalaj S Saxena": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "James Neesham": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Jason Holder": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Jasprit Bumrah": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Jayant Yadav": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Jaydev Unadkat": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Jofra Archer": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Josh Hazlewood": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "K Khejroliya": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "K Yadav": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 170000.0
+    },
+    "KA Maharaj": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "KL Nagarkoti": {
+        "bowler_econ": 9.31,
+        "bowler_avg": 57.4
+    },
+    "KM Asif": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "KR Mayers": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "KT Maphaka": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "KW Richardson": {
+        "bowler_econ": 8.33,
+        "bowler_avg": 25.21
+    },
+    "Kagiso Rabada": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Kane Williamson": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Karn Sharma": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Kartik Tyagi": {
+        "bowler_econ": 8.91,
+        "bowler_avg": 41.14
+    },
+    "Khaleel Ahmed": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Kieron Pollard": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Krishnappa Gowtham": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Krunal Pandya": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Kuldeep Sen": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Kuldeep Yadav": {
+        "bowler_econ": 8.22,
+        "bowler_avg": 27.39
+    },
+    "Kumar Kartikeya Singh": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Kyle Jamieson": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "L Ngidi": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "L Wood": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "LB Williams": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "LI Meriwala": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Lalit Yadav": {
+        "bowler_econ": 7.82,
+        "bowler_avg": 31.62
+    },
+    "Liam Livingstone": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Lockie Ferguson": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "M Pathirana": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "M Siddharth": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "MA Wood": {
+        "bowler_econ": 12.0,
+        "bowler_avg": 500000.0
+    },
+    "MJ Henry": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "MJ Suthar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "MP Yadav": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "MW Short": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Maheesh Theekshana": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mahipal Lomror": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Marco Jansen": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Marcus Stoinis": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mayank Dagar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mayank Markande": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Michael Bracewell": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mitchell Marsh": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mitchell Santner": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mitchell Starc": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Moeen Ali": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mohammad Nabi": {
+        "bowler_econ": 7.25,
+        "bowler_avg": 32.08
+    },
+    "Mohammad Shami": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mohammed Siraj": {
+        "bowler_econ": 8.52,
+        "bowler_avg": 33.76
+    },
+    "Mohit Rathee": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mohit Sharma": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mohsin Khan": {
+        "bowler_econ": 5.88,
+        "bowler_avg": 14.43
+    },
+    "Moises Henriques": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Monu Kumar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mujeeb Ur Rahman": {
+        "bowler_econ": 7.94,
+        "bowler_avg": 31.47
+    },
+    "Mukesh Choudhary": {
+        "bowler_econ": 8.76,
+        "bowler_avg": 26.56
+    },
+    "Mukesh Kumar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Murugan Ashwin": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Mustafizur Rahman": {
+        "bowler_econ": 7.67,
+        "bowler_avg": 30.2
+    },
+    "N Burger": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "N Thushara": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "N Wadhera": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "NA Saini": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Naman Dhir": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Nathan Coulter-Nile": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Nathan Ellis": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Navdeep Saini": {
+        "bowler_econ": 8.47,
+        "bowler_avg": 44.19
+    },
+    "Naveen-ul-Haq": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Nithish Kumar Reddy": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Nitish Rana": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Noor Ahmad": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Obed McCoy": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Odean Smith": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "P Dubey": {
+        "bowler_econ": 9.0,
+        "bowler_avg": 720000.0
+    },
+    "PH Solanki": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "PVSN Raju": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Pat Cummins": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Piyush Chawla": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Pradeep Sangwan": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Prasidh Krishna": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Prince Yadav": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "R Goyal": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "R Ravindra": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "R Sanjay Yadav": {
+        "bowler_econ": 9.86,
+        "bowler_avg": 230000.0
+    },
+    "RJ Gleeson": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "RJW Topley": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "RS Hangargekar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Rahul Chahar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Rahul Tewatia": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Ramandeep Singh": {
+        "bowler_econ": 8.05,
+        "bowler_avg": 9.17
+    },
+    "Rashid Khan": {
+        "bowler_econ": 6.48,
+        "bowler_avg": 21.53
+    },
+    "Rasikh Salam": {
+        "bowler_econ": 8.24,
+        "bowler_avg": 700000.0
+    },
+    "Ravi Bishnoi": {
+        "bowler_econ": 7.4,
+        "bowler_avg": 29.27
+    },
+    "Ravichandran Ashwin": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Ravindra Jadeja": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Riley Meredith": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Ripal Patel": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Rishi Dhawan": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Riyan Parag": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Rohit Sharma": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Romario Shepherd": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Rovman Powell": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "S Joseph": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "S Kaul": {
+        "bowler_econ": 8.59,
+        "bowler_avg": 30.55
+    },
+    "S Nadeem": {
+        "bowler_econ": 7.48,
+        "bowler_avg": 37.5
+    },
+    "S Sandeep Warrier": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "SH Johnson": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "SS Cottrell": {
+        "bowler_econ": 8.11,
+        "bowler_avg": 29.5
+    },
+    "SSB Magala": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "SZ Mulani": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Sai Kishore": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Sam Curran": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Sandeep Sharma": {
+        "bowler_econ": 7.62,
+        "bowler_avg": 26.72
+    },
+    "Sean Abbott": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Shahbaz Ahmed": {
+        "bowler_econ": 8.41,
+        "bowler_avg": 36.77
+    },
+    "Shahrukh Khan": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Shakib Al Hasan": {
+        "bowler_econ": 7.38,
+        "bowler_avg": 29.59
+    },
+    "Shardul Thakur": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Shashank Singh": {
+        "bowler_econ": 9.23,
+        "bowler_avg": 200000.0
+    },
+    "Shivam Dube": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Shivam Mavi": {
+        "bowler_econ": 8.37,
+        "bowler_avg": 31.93
+    },
+    "Shreyas Gopal": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Shreyas Iyer": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Sikandar Raza": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Simarjeet Singh": {
+        "bowler_econ": 7.59,
+        "bowler_avg": 35.75
+    },
+    "Sumit Kumar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Sunil Narine": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Suyash Sharma": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Swapnil Singh": {
+        "bowler_econ": 8.85,
+        "bowler_avg": 89.99
+    },
+    "T Natarajan": {
+        "bowler_econ": 8.44,
+        "bowler_avg": 29.37
+    },
+    "T Shamsi": {
+        "bowler_econ": 9.25,
+        "bowler_avg": 61.66
+    },
+    "TK Curran": {
+        "bowler_econ": 10.29,
+        "bowler_avg": 33.23
+    },
+    "TM Head": {
+        "bowler_econ": 10.12,
+        "bowler_avg": 40.5
+    },
+    "Tilak Varma": {
+        "bowler_econ": 6.5,
+        "bowler_avg": 130000.0
+    },
+    "Tim Southee": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Trent Boult": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Tristan Stubbs": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Tushar Deshpande": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Tymal Mills": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Umesh Yadav": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Umran Malik": {
+        "bowler_econ": 8.52,
+        "bowler_avg": 22.96
+    },
+    "V Kaverappa": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "V Nigam": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "V Puthur": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "V Viyaskanth": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Vaibhav Arora": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Varun Aaron": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Varun Chakaravarthy": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Venkatesh Iyer": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Vijay Shankar": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Vijaykumar Vyshak": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Vivrant Sharma": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "WD Parnell": {
+        "bowler_econ": 7.3,
+        "bowler_avg": 28.12
+    },
+    "WG Jacks": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Wanindu Hasaranga": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Washington Sundar": {
+        "bowler_econ": 7.22,
+        "bowler_avg": 33.82
+    },
+    "Yash Dayal": {
+        "bowler_econ": 8.66,
+        "bowler_avg": 26.91
+    },
+    "Yash Thakur": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Yashasvi Jaiswal": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Yudhvir Singh": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    },
+    "Yuzvendra Chahal": {
+        "bowler_econ": 8.5,
+        "bowler_avg": 25.0
+    }
+}

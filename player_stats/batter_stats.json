@@ -1,0 +1,1306 @@
+{
+    "A Kamboj": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "A Raghuvanshi": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "AA Kulkarni": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "AB de Villiers": {
+        "batter_avg": 30.48,
+        "batter_sr": 148.58
+    },
+    "AJ Hosein": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "AJ Turner": {
+        "batter_avg": 0.75,
+        "batter_sr": 27.27
+    },
+    "AT Carey": {
+        "batter_avg": 10.67,
+        "batter_sr": 110.34
+    },
+    "AU Rashid": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Aaron Finch": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Abdul Basith": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Abdul Samad": {
+        "batter_avg": 12.0,
+        "batter_sr": 139.02
+    },
+    "Abhijeet Tomar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Abhinav Manohar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Abhishek Sharma": {
+        "batter_avg": 18.53,
+        "batter_sr": 130.53
+    },
+    "Abishek Porel": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Adam Milne": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Adam Zampa": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Aiden Markram": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Ajinkya Rahane": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Akash Deep": {
+        "batter_avg": 0.0,
+        "batter_sr": 0.0
+    },
+    "Akash Madhwal": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Alzarri Joseph": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Aman Hakim Khan": {
+        "batter_avg": 5.0,
+        "batter_sr": 166.67
+    },
+    "Ambati Rayudu": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Amit Mishra": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Andre Russell": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Andrew Tye": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Aniket Verma": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Ankit Rajpoot": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Anmolpreet Singh": {
+        "batter_avg": 9.67,
+        "batter_sr": 107.41
+    },
+    "Anrich Nortje": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Anuj Rawat": {
+        "batter_avg": 14.33,
+        "batter_sr": 104.03
+    },
+    "Anukul Roy": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Arjun Tendulkar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Arshad Khan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Arshad Khan (2)": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Arshdeep Singh": {
+        "batter_avg": 0.62,
+        "batter_sr": 63.89
+    },
+    "Ashutosh Sharma": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Atharva Taide": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Avesh Khan": {
+        "batter_avg": 0.82,
+        "batter_sr": 163.16
+    },
+    "Axar Patel": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Ayush Badoni": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Azmatullah Omarzai": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "BR Sharath": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Baba Indrajith": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Ben Stokes": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Bhanuka Rajapaksa": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Bhuvneshwar Kumar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "C Green": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "CR Woakes": {
+        "batter_avg": 3.71,
+        "batter_sr": 101.3
+    },
+    "Chetan Sakariya": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Chris Gayle": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Chris Jordan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Chris Lynn": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Chris Morris": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "D Ferreira": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "DJ Malan": {
+        "batter_avg": 26.0,
+        "batter_sr": 100.0
+    },
+    "DS Rathi": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Dale Steyn": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Dan Christian": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Daniel Sams": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Darshan Nalkande": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Daryl Mitchell": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "David Miller": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "David Warner": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "David Wiese": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "David Willey": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Deepak Chahar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Deepak Hooda": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Devdutt Padikkal": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Devon Conway": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Dewald Brevis": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Dhawal Kulkarni": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Dhruv Jurel": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Dinesh Karthik": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Dushmantha Chameera": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Dwaine Pretorius": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Dwayne Bravo": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Eoin Morgan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Evin Lewis": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Fabian Allen": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Faf Du Plessis": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Fazalhaq Farooqi": {
+        "batter_avg": 0.67,
+        "batter_sr": 25.0
+    },
+    "G Coetzee": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "GD Phillips": {
+        "batter_avg": 8.67,
+        "batter_sr": 78.79
+    },
+    "GHS Garton": {
+        "batter_avg": 0.4,
+        "batter_sr": 50.0
+    },
+    "Glenn Maxwell": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Gulbadin Naib": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Gurkeerat Singh": {
+        "batter_avg": 15.97,
+        "batter_sr": 117.2
+    },
+    "H Klaasen": {
+        "batter_avg": 11.0,
+        "batter_sr": 113.79
+    },
+    "HC Brook": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Harbhajan Singh": {
+        "batter_avg": 5.11,
+        "batter_sr": 130.97
+    },
+    "Hardik Pandya": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Harpreet Brar": {
+        "batter_avg": 7.07,
+        "batter_sr": 106.0
+    },
+    "Harpreet Singh": {
+        "batter_avg": 6.67,
+        "batter_sr": 76.92
+    },
+    "Harshal Patel": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Harshit Rana": {
+        "batter_avg": 1.0,
+        "batter_sr": 100.0
+    },
+    "Hrithik Shokeen": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Imran Tahir": {
+        "batter_avg": 0.56,
+        "batter_sr": 89.19
+    },
+    "Ishan Kishan": {
+        "batter_avg": 26.71,
+        "batter_sr": 129.5
+    },
+    "Ishant Sharma": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Isuru Udana": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "J Fraser-McGurk": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "JA Richardson": {
+        "batter_avg": 5.0,
+        "batter_sr": 60.0
+    },
+    "JE Root": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "JL Pattinson": {
+        "batter_avg": 1.5,
+        "batter_sr": 115.38
+    },
+    "JP Behrendorff": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "JR Philippe": {
+        "batter_avg": 15.6,
+        "batter_sr": 97.5
+    },
+    "Jagadeesan Narayan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jagadeesha Suchith": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "James Neesham": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jason Holder": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jason Roy": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jasprit Bumrah": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jayant Yadav": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jaydev Unadkat": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jitesh Sharma": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jofra Archer": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jonny Bairstow": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Jos Buttler": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Josh Hazlewood": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "K L Rahul": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "K Yadav": {
+        "batter_avg": 0.0,
+        "batter_sr": 0.0
+    },
+    "KA Maharaj": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "KL Nagarkoti": {
+        "batter_avg": 1.83,
+        "batter_sr": 64.71
+    },
+    "KM Asif": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "KR Mayers": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Kagiso Rabada": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Kane Williamson": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Karn Sharma": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Kartik Tyagi": {
+        "batter_avg": 0.81,
+        "batter_sr": 81.25
+    },
+    "Karun Nair": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Kedar Jadhav": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Khaleel Ahmed": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Kieron Pollard": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Krishnappa Gowtham": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Krunal Pandya": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Kuldeep Sen": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Kuldeep Yadav": {
+        "batter_avg": 1.78,
+        "batter_sr": 80.77
+    },
+    "Kumar Kartikeya Singh": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Kumar Kushagra": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Kyle Jamieson": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "L Wood": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "LB Williams": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Lalit Yadav": {
+        "batter_avg": 13.47,
+        "batter_sr": 100.88
+    },
+    "Liam Livingstone": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Liton Das": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Lockie Ferguson": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "MA Wood": {
+        "batter_avg": 1.0,
+        "batter_sr": 20.0
+    },
+    "MD Shanaka": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "MJ Suthar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "MS Dhoni": {
+        "batter_avg": 24.28,
+        "batter_sr": 130.93
+    },
+    "MW Short": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Maheesh Theekshana": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mahipal Lomror": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Manan Vohra": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mandeep Singh": {
+        "batter_avg": 18.0,
+        "batter_sr": 120.68
+    },
+    "Manish Pandey": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Marco Jansen": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Marcus Stoinis": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Matthew Wade": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mayank Agarwal": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mayank Dagar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mayank Markande": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Michael Bracewell": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mitchell Marsh": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mitchell Santner": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mitchell Starc": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Moeen Ali": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mohammad Nabi": {
+        "batter_avg": 10.94,
+        "batter_sr": 147.62
+    },
+    "Mohammad Shami": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mohammed Siraj": {
+        "batter_avg": 1.48,
+        "batter_sr": 86.49
+    },
+    "Mohit Rathee": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mohit Sharma": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mohsin Khan": {
+        "batter_avg": 2.56,
+        "batter_sr": 121.05
+    },
+    "Moises Henriques": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mujeeb Ur Rahman": {
+        "batter_avg": 0.63,
+        "batter_sr": 80.0
+    },
+    "Mukesh Choudhary": {
+        "batter_avg": 0.46,
+        "batter_sr": 100.0
+    },
+    "Mukesh Kumar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Murali Vijay": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Murugan Ashwin": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Mustafizur Rahman": {
+        "batter_avg": 0.26,
+        "batter_sr": 54.55
+    },
+    "N Wadhera": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "NS Naik": {
+        "batter_avg": 7.75,
+        "batter_sr": 58.49
+    },
+    "Naman Dhir": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Nathan Coulter-Nile": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Nathan Ellis": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Navdeep Saini": {
+        "batter_avg": 1.1,
+        "batter_sr": 86.84
+    },
+    "Naveen-ul-Haq": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Nicholas Pooran": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Nithish Kumar Reddy": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Nitish Rana": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Noor Ahmad": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Obed McCoy": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Odean Smith": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "P Dubey": {
+        "batter_avg": 2.33,
+        "batter_sr": 53.85
+    },
+    "PD Salt": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "PVSN Raju": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Pat Cummins": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Piyush Chawla": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Prabhsimran Singh": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Pradeep Sangwan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Prasidh Krishna": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Prerak Mankad": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Prithvi Shaw": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Priyam Garg": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Priyansh Arya": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Quinton De Kock": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "R Minz": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "R Ravindra": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "R Sanjay Yadav": {
+        "batter_avg": 0.0,
+        "batter_sr": 0.0
+    },
+    "RD Rickelton": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "RJ Gleeson": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "RJW Topley": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "RK Bhui": {
+        "batter_avg": 3.5,
+        "batter_sr": 38.89
+    },
+    "RR Rossouw": {
+        "batter_avg": 10.6,
+        "batter_sr": 103.92
+    },
+    "Rahmanullah Gurbaz": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rahul Chahar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rahul Tewatia": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rahul Tripathi": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rajangad Bawa": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rajat Patidar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Ramandeep Singh": {
+        "batter_avg": 9.0,
+        "batter_sr": 107.14
+    },
+    "Rashid Khan": {
+        "batter_avg": 3.4,
+        "batter_sr": 146.26
+    },
+    "Rasikh Salam": {
+        "batter_avg": 4.0,
+        "batter_sr": 120.0
+    },
+    "Rassie van der Dussen": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Ravi Bishnoi": {
+        "batter_avg": 0.22,
+        "batter_sr": 44.44
+    },
+    "Ravichandran Ashwin": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Ravindra Jadeja": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Riley Meredith": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rinku Singh": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Ripal Patel": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rishabh Pant": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rishi Dhawan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Riyan Parag": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Robin Uthappa": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rohit Sharma": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Romario Shepherd": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Rovman Powell": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Ruturaj Gaikwad": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "S Kaul": {
+        "batter_avg": 0.36,
+        "batter_sr": 55.56
+    },
+    "S Nadeem": {
+        "batter_avg": 0.55,
+        "batter_sr": 44.32
+    },
+    "SB Dubey": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "SD Hope": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "SH Johnson": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "SP Goswami": {
+        "batter_avg": 13.95,
+        "batter_sr": 95.44
+    },
+    "SS Cottrell": {
+        "batter_avg": 0.0,
+        "batter_sr": 0.0
+    },
+    "SZ Mulani": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sachin Baby": {
+        "batter_avg": 11.08,
+        "batter_sr": 117.07
+    },
+    "Sai Kishore": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sai Sudharsan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sam Billings": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sam Curran": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sameer Rizvi": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sandeep Sharma": {
+        "batter_avg": 0.5,
+        "batter_sr": 78.79
+    },
+    "Sanju Samson": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sanvir Singh": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sarfaraz Khan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Saurabh Tiwary": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Saurav Chauhan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sean Abbott": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shahbaz Ahmed": {
+        "batter_avg": 10.73,
+        "batter_sr": 110.28
+    },
+    "Shahrukh Khan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shakib Al Hasan": {
+        "batter_avg": 11.2,
+        "batter_sr": 119.55
+    },
+    "Shane Watson": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shardul Thakur": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shashank Singh": {
+        "batter_avg": 11.5,
+        "batter_sr": 146.81
+    },
+    "Sheldon Jackson": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sherfane Rutherford": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shikhar Dhawan": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shimron Hetmyer": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shivam Dube": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shivam Mavi": {
+        "batter_avg": 1.59,
+        "batter_sr": 87.93
+    },
+    "Shivam Singh": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shreyas Gopal": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shreyas Iyer": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Shubman Gill": {
+        "batter_avg": 27.14,
+        "batter_sr": 122.19
+    },
+    "Sikandar Raza": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Simarjeet Singh": {
+        "batter_avg": 1.17,
+        "batter_sr": 87.5
+    },
+    "Srikar Bharat": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Steve Smith": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sumit Kumar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Sunil Narine": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Suresh Raina": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Suryakumar Yadav": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Suyash S Prabhudessai": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Swapnil Singh": {
+        "batter_avg": 2.4,
+        "batter_sr": 60.0
+    },
+    "T Banton": {
+        "batter_avg": 9.0,
+        "batter_sr": 81.82
+    },
+    "T Kohler-Cadmore": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "T Natarajan": {
+        "batter_avg": 0.09,
+        "batter_sr": 60.0
+    },
+    "T Shamsi": {
+        "batter_avg": 0.4,
+        "batter_sr": 50.0
+    },
+    "TK Curran": {
+        "batter_avg": 9.77,
+        "batter_sr": 117.59
+    },
+    "TM Head": {
+        "batter_avg": 20.5,
+        "batter_sr": 135.76
+    },
+    "Tanush Kotian": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Tilak Varma": {
+        "batter_avg": 28.36,
+        "batter_sr": 126.84
+    },
+    "Tim David": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Tim Seifert": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Tim Southee": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Trent Boult": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Tristan Stubbs": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Tushar Deshpande": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Tymal Mills": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Umesh Yadav": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Umran Malik": {
+        "batter_avg": 0.24,
+        "batter_sr": 50.0
+    },
+    "V Nigam": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "V Viyaskanth": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Vaibhav Arora": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Varun Aaron": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Varun Chakaravarthy": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Venkatesh Iyer": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Vijay Shankar": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Vijaykumar Vyshak": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Virat Kohli": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Virat Singh": {
+        "batter_avg": 7.5,
+        "batter_sr": 57.69
+    },
+    "Vishnu Vinod": {
+        "batter_avg": 6.33,
+        "batter_sr": 73.08
+    },
+    "Vivrant Sharma": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "WD Parnell": {
+        "batter_avg": 2.42,
+        "batter_sr": 78.75
+    },
+    "WG Jacks": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Wanindu Hasaranga": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Washington Sundar": {
+        "batter_avg": 6.36,
+        "batter_sr": 114.39
+    },
+    "Wriddhiman Saha": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "YV Dhull": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Yash Dayal": {
+        "batter_avg": 0.0,
+        "batter_sr": 0.0
+    },
+    "Yashasvi Jaiswal": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Yudhvir Singh": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    },
+    "Yuzvendra Chahal": {
+        "batter_avg": 25.0,
+        "batter_sr": 125.0
+    }
+}

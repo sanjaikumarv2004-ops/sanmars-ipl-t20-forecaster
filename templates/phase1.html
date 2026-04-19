@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Innings Score Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- ───── NAVBAR ───── -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <a href="/" class="navbar-back">← Back</a>
+            🏏 IPL Predictor
+        </div>
+    </nav>
+
+    <!-- ───── PAGE HEADER ───── -->
+    <section class="page-header phase1-header">
+        <h1>🎯 First Innings Score Predictor</h1>
+        <p>Fill in the current match situation to predict the final score.</p>
+    </section>
+
+    <!-- ───── MAIN FORM ───── -->
+    <section class="form-section">
+        <div class="form-container">
+
+            <!-- ── BLOCK 1 : Team & Venue ── -->
+            <div class="form-block">
+                <h3 class="form-block-title">🏟️ Team & Venue</h3>
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="batting_team">Batting Team</label>
+                        <select id="batting_team" name="batting_team">
+                            <option value="">-- Select --</option>
+                            <option>Chennai Super Kings</option>
+                            <option>Delhi Capitals</option>
+                            <option>Gujarat Titans</option>
+                            <option>Kolkata Knight Riders</option>
+                            <option>Lucknow Super Giants</option>
+                            <option>Mumbai Indians</option>
+                            <option>Punjab Kings</option>
+                            <option>Rajasthan Royals</option>
+                            <option>Royal Challengers Bengaluru</option>
+                            <option>Sunrisers Hyderabad</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bowling_team">Bowling Team</label>
+                        <select id="bowling_team" name="bowling_team">
+                            <option value="">-- Select --</option>
+                            <option>Chennai Super Kings</option>
+                            <option>Delhi Capitals</option>
+                            <option>Gujarat Titans</option>
+                            <option>Kolkata Knight Riders</option>
+                            <option>Lucknow Super Giants</option>
+                            <option>Mumbai Indians</option>
+                            <option>Punjab Kings</option>
+                            <option>Rajasthan Royals</option>
+                            <option>Royal Challengers Bengaluru</option>
+                            <option>Sunrisers Hyderabad</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="stadium">Stadium</label>
+                        <select id="stadium" name="stadium">
+                            <option value="">-- Select --</option>
+                            <option>Sheikh Zayed Stadium</option>
+                            <option>Dubai International Cricket Stadium</option>
+                            <option>Sharjah Cricket Stadium</option>
+                            <option>MA Chidambaram Stadium</option>
+                            <option>Wankhede Stadium</option>
+                            <option>Narendra Modi Stadium</option>
+                            <option>Arun Jaitley Stadium</option>
+                            <option>Brabourne Stadium</option>
+                            <option>DY Patil Stadium</option>
+                            <option>MCA Stadium</option>
+                            <option>Eden Gardens</option>
+                            <option>PCA Stadium</option>
+                            <option>Ekana Cricket Stadium</option>
+                            <option>Rajiv Gandhi Intl Stadium</option>
+                            <option>M Chinnaswamy Stadium</option>
+                            <option>Barsapara Cricket Stadium</option>
+                            <option>Sawai Mansingh Stadium</option>
+                            <option>HPCA Stadium</option>
+                            <option>Mullanpur Cricket Stadium</option>
+                            <option>ACA-VDCA Stadium</option>
+                        </select>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ── BLOCK 2 : Pitch Conditions ── -->
+            <div class="form-block">
+                <h3 class="form-block-title">🌿 Pitch Conditions</h3>
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="pitch_type">Pitch Type</label>
+                        <select id="pitch_type" name="pitch_type">
+                            <option value="">-- Select --</option>
+                            <option>Balanced</option>
+                            <option>Batting-friendly</option>
+                            <option>Sluggish</option>
+                            <option>Spin-friendly</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="grass_cover">Grass Cover</label>
+                        <select id="grass_cover" name="grass_cover">
+                            <option value="">-- Select --</option>
+                            <option>Low</option>
+                            <option>Medium</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="moisture">Moisture</label>
+                        <select id="moisture" name="moisture">
+                            <option value="">-- Select --</option>
+                            <option>Low</option>
+                            <option>Medium</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bounce_and_carry">Bounce & Carry</label>
+                        <select id="bounce_and_carry" name="bounce_and_carry">
+                            <option value="">-- Select --</option>
+                            <option>Consistent</option>
+                            <option>Low</option>
+                            <option>Sluggish</option>
+                            <option>True bounce</option>
+                        </select>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ── BLOCK 3 : Match Situation ── -->
+            <div class="form-block">
+                <h3 class="form-block-title">📊 Match Situation</h3>
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="current_score">Current Score</label>
+                        <input type="number" id="current_score"
+                               placeholder="e.g. 85" min="0" max="400">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="balls_remaining">Balls Remaining</label>
+                        <input type="number" id="balls_remaining"
+                               placeholder="e.g. 60" min="0" max="120">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="wickets_fallen">Wickets Fallen</label>
+                        <input type="number" id="wickets_fallen"
+                               placeholder="e.g. 3" min="0" max="10">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="crr">Current Run Rate (CRR)</label>
+                        <input type="number" id="crr" step="0.01"
+                               placeholder="e.g. 8.50" min="0" max="54">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ── BLOCK 4 : Player Details ── -->
+            <div class="form-block">
+                <h3 class="form-block-title">👤 Player Details</h3>
+                <div class="form-grid">
+
+                    <!-- Batter -->
+                    <div class="form-group autocomplete-wrapper">
+                        <label for="batter_input">Batter</label>
+                        <input type="text" id="batter_input"
+                               placeholder="Type batter name..."
+                               autocomplete="off">
+                        <div class="autocomplete-dropdown" id="batter_dropdown"></div>
+                        <input type="hidden" id="batter_value">
+                    </div>
+
+                    <!-- Non Striker -->
+                    <div class="form-group autocomplete-wrapper">
+                        <label for="non_striker_input">Non Striker</label>
+                        <input type="text" id="non_striker_input"
+                               placeholder="Type non-striker name..."
+                               autocomplete="off">
+                        <div class="autocomplete-dropdown" id="non_striker_dropdown"></div>
+                        <input type="hidden" id="non_striker_value">
+                    </div>
+
+                    <!-- Bowler -->
+                    <div class="form-group autocomplete-wrapper">
+                        <label for="bowler_input">Bowler</label>
+                        <input type="text" id="bowler_input"
+                               placeholder="Type bowler name..."
+                               autocomplete="off">
+                        <div class="autocomplete-dropdown" id="bowler_dropdown"></div>
+                        <input type="hidden" id="bowler_value">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ── PREDICT BUTTON ── -->
+            <div class="predict-btn-wrapper">
+                <button class="predict-btn btn-phase1" id="predict_btn"
+                        onclick="predictPhase1()">
+                    🎯 Predict Final Score
+                </button>
+            </div>
+
+            <!-- ── RESULT BOX ── -->
+            <div class="result-box" id="result_box" style="display:none;">
+                <div class="result-label">Predicted Final Score</div>
+                <div class="result-value" id="result_value">--</div>
+                <div class="result-sub" id="result_sub"></div>
+            </div>
+
+            <!-- ── ERROR BOX ── -->
+            <div class="error-box" id="error_box" style="display:none;">
+                <span id="error_message"></span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ───── FOOTER ───── -->
+    <footer class="footer">
+        <p>Built with 🏏 &amp; Machine Learning &nbsp;|&nbsp; IPL Predictor</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/phase1.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- ───── NAVBAR ───── -->
+    <nav class="navbar">
+        <div class="navbar-brand">🏏 IPL Predictor</div>
+    </nav>
+
+    <!-- ───── HERO SECTION ───── -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">IPL Match Predictor</h1>
+            <p class="hero-subtitle">
+                Powered by Machine Learning — Predict first innings scores
+                and second innings match outcomes ball by ball.
+            </p>
+        </div>
+    </section>
+
+    <!-- ───── CARDS SECTION ───── -->
+    <section class="cards-section">
+        <div class="cards-container">
+
+            <!-- Phase 1 Card -->
+            <div class="card" id="card-phase1">
+                <div class="card-icon">🎯</div>
+                <h2 class="card-title">First Innings</h2>
+                <h3 class="card-subtitle">Score Predictor</h3>
+                <p class="card-description">
+                    Predict the final score of the first innings based on
+                    current match situation, pitch conditions, and
+                    player statistics.
+                </p>
+                <ul class="card-features">
+                    <li>✅ Live match situation inputs</li>
+                    <li>✅ Pitch & ground conditions</li>
+                    <li>✅ Player stats via autocomplete</li>
+                    <li>✅ Powered by CatBoost Regressor</li>
+                </ul>
+                <a href="/phase1" class="card-btn btn-phase1">
+                    Predict Score →
+                </a>
+            </div>
+
+            <!-- Phase 2 Card -->
+            <div class="card" id="card-phase2">
+                <div class="card-icon">🏆</div>
+                <h2 class="card-title">Second Innings</h2>
+                <h3 class="card-subtitle">Win Predictor</h3>
+                <p class="card-description">
+                    Predict whether the batting team will win or lose
+                    the second innings chase based on current match
+                    situation and player statistics.
+                </p>
+                <ul class="card-features">
+                    <li>✅ Target & chase situation inputs</li>
+                    <li>✅ Pitch & ground conditions</li>
+                    <li>✅ Player stats via autocomplete</li>
+                    <li>✅ Powered by CatBoost Classifier</li>
+                </ul>
+                <a href="/phase2" class="card-btn btn-phase2">
+                    Predict Winner →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ───── FOOTER ───── -->
+    <footer class="footer">
+        <p>Built with 🏏 &amp; Machine Learning &nbsp;|&nbsp; IPL Predictor</p>
+    </footer>
+
+</body>
+</html>
